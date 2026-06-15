@@ -48,6 +48,13 @@
             <scope>runtime</scope>
         </dependency>
 
+
+        <!-- should already exist via spring-boot-starter-web -->
+        <dependency>
+            <groupId>com.fasterxml.jackson.core</groupId>
+            <artifactId>jackson-databind</artifactId>
+        </dependency>
+
         <!-- Uncomment for MySQL instead of PostgreSQL
         <dependency>
             <groupId>com.mysql</groupId>
